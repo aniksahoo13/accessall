@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #101827;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px #0005;
+        }
+
+        header h2 {
+            color: #00c6ff;
+        }
+
+        #clock {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00ffcc;
+        }
+
+        .container {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #ddd;
+        }
+
+        .links {
+            margin-top: 40px;
+        }
+
+        .links a {
+            display: inline-block;
+            background: white;
+            color: #243b55;
+            text-decoration: none;
+            padding: 16px 35px;
+            margin: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            background: #00c6ff;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Website</h2>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <div class="container">
+
+        <h1>Welcome to My Website!</h1>
+
+        <p>Explore your favourite websites in one place.</p>
+
+        <div class="links">
+            <a href="https://www.google.com" target="_blank">Google</a>
+
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+
+            <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 My Website | Created by Me
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const time = now.toLocaleTimeString('en-IN', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            document.getElementById("clock").textContent = time;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>
